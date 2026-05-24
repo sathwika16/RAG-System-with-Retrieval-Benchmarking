@@ -1,4 +1,4 @@
-# Option B: RAG System with Retrieval Benchmarking
+# RAG System with Retrieval Benchmarking
 
 This repository is a complete baseline for **GCPL AI Intern Hackathon - Option B**.
 
