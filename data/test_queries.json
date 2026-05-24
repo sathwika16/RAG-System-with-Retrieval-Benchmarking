@@ -1,0 +1,62 @@
+[
+  {
+    "query_id": "Q1",
+    "query": "How does GenAI improve SKU-store demand forecasting in FMCG?",
+    "expected_answer": "It combines historical demand retrieval and LLM analysis to support planners, reducing stockouts and overstock.",
+    "relevant_doc_ids": ["retail_demand_forecasting"]
+  },
+  {
+    "query_id": "Q2",
+    "query": "What are key risks in supplier risk monitoring copilots?",
+    "expected_answer": "Hallucinated summaries and stale external signals are major risks.",
+    "relevant_doc_ids": ["procurement_risk_monitoring"]
+  },
+  {
+    "query_id": "Q3",
+    "query": "Which use case mentions SOP retrieval for warehouse operations?",
+    "expected_answer": "Warehouse automation assistants retrieve SOPs and incident logs.",
+    "relevant_doc_ids": ["warehouse_automation_assistant"]
+  },
+  {
+    "query_id": "Q4",
+    "query": "What impact is expected from GenAI route optimization?",
+    "expected_answer": "Lower fuel costs and better on-time delivery.",
+    "relevant_doc_ids": ["route_optimization_last_mile"]
+  },
+  {
+    "query_id": "Q5",
+    "query": "How do quality teams combine vision and retrieval in FMCG?",
+    "expected_answer": "Detected defects trigger retrieval of QA protocols and audit evidence.",
+    "relevant_doc_ids": ["quality_control_vision_and_text"]
+  },
+  {
+    "query_id": "Q6",
+    "query": "Where is hybrid retrieval useful in supply-chain planning?",
+    "expected_answer": "Inventory rebalancing uses semantic retrieval plus keyword filters.",
+    "relevant_doc_ids": ["inventory_rebalancing_network"]
+  },
+  {
+    "query_id": "Q7",
+    "query": "What supports faster recall execution in FMCG RAG systems?",
+    "expected_answer": "Metadata-aware retrieval over lot, geography, and compliance records.",
+    "relevant_doc_ids": ["returns_and_recall_management"]
+  },
+  {
+    "query_id": "Q8",
+    "query": "How can retrieval assistants help Scope 3 reporting?",
+    "expected_answer": "They assemble traceable evidence from supplier and logistics documents.",
+    "relevant_doc_ids": ["sustainability_scope3_tracking"]
+  },
+  {
+    "query_id": "Q9",
+    "query": "Name a medium maturity GenAI use case in warehouse or routing operations.",
+    "expected_answer": "Warehouse automation and route optimization are both medium maturity.",
+    "relevant_doc_ids": ["warehouse_automation_assistant", "route_optimization_last_mile"]
+  },
+  {
+    "query_id": "Q10",
+    "query": "What common data risk appears across demand and inventory use cases?",
+    "expected_answer": "Data quality and master data consistency issues are common risks.",
+    "relevant_doc_ids": ["retail_demand_forecasting", "inventory_rebalancing_network"]
+  }
+]

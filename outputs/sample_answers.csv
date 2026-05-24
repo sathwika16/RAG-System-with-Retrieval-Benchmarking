@@ -1,0 +1,205 @@
+query_id,chunking,embedding,retrieval_mode,rerank,query,answer
+Q1,fixed,tfidf,vector,False,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,fixed,tfidf,vector,False,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,fixed,tfidf,vector,False,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1]"
+Q1,fixed,tfidf,vector,True,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,fixed,tfidf,vector,True,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,fixed,tfidf,vector,True,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1]"
+Q1,fixed,tfidf,hybrid,False,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,fixed,tfidf,hybrid,False,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,fixed,tfidf,hybrid,False,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1]"
+Q1,fixed,tfidf,hybrid,True,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,fixed,tfidf,hybrid,True,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,fixed,tfidf,hybrid,True,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1]"
+Q1,fixed,hashing_svd,vector,False,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] A common implementation pattern is retrieval of similar historical demand episodes and LLM-based narrative analysis for planners. [source: retail_demand_forecasting_c1]"
+Q2,fixed,hashing_svd,vector,False,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,fixed,hashing_svd,vector,False,Which use case mentions SOP retrieval for warehouse operations?,"# Scope 3 Sustainability Tracking
+
+Sustainability teams in FMCG use retrieval-based assistants to compile Scope 3 emission evidence from supplier disclosures, logistics records, and packaging specifications. [source: sustainability_scope3_tracking_c1] # Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1]"
+Q1,fixed,hashing_svd,vector,True,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,fixed,hashing_svd,vector,True,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,fixed,hashing_svd,vector,True,Which use case mentions SOP retrieval for warehouse operations?,"# Scope 3 Sustainability Tracking
+
+Sustainability teams in FMCG use retrieval-based assistants to compile Scope 3 emission evidence from supplier disclosures, logistics records, and packaging specifications. [source: sustainability_scope3_tracking_c1] # Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1]"
+Q1,fixed,hashing_svd,hybrid,False,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,fixed,hashing_svd,hybrid,False,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,fixed,hashing_svd,hybrid,False,Which use case mentions SOP retrieval for warehouse operations?,"# Scope 3 Sustainability Tracking
+
+Sustainability teams in FMCG use retrieval-based assistants to compile Scope 3 emission evidence from supplier disclosures, logistics records, and packaging specifications. [source: sustainability_scope3_tracking_c1] # Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1]"
+Q1,fixed,hashing_svd,hybrid,True,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,fixed,hashing_svd,hybrid,True,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,fixed,hashing_svd,hybrid,True,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Scope 3 Sustainability Tracking
+
+Sustainability teams in FMCG use retrieval-based assistants to compile Scope 3 emission evidence from supplier disclosures, logistics records, and packaging specifications. [source: sustainability_scope3_tracking_c1]"
+Q1,sentence_window,tfidf,vector,False,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,sentence_window,tfidf,vector,False,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,sentence_window,tfidf,vector,False,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1]"
+Q1,sentence_window,tfidf,vector,True,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,sentence_window,tfidf,vector,True,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,sentence_window,tfidf,vector,True,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1]"
+Q1,sentence_window,tfidf,hybrid,False,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,sentence_window,tfidf,hybrid,False,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,sentence_window,tfidf,hybrid,False,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1]"
+Q1,sentence_window,tfidf,hybrid,True,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,sentence_window,tfidf,hybrid,True,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,sentence_window,tfidf,hybrid,True,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1]"
+Q1,sentence_window,hashing_svd,vector,False,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] A common implementation pattern is retrieval of similar historical demand episodes and LLM-based narrative analysis for planners. [source: retail_demand_forecasting_c1]"
+Q2,sentence_window,hashing_svd,vector,False,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,sentence_window,hashing_svd,vector,False,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Scope 3 Sustainability Tracking
+
+Sustainability teams in FMCG use retrieval-based assistants to compile Scope 3 emission evidence from supplier disclosures, logistics records, and packaging specifications. [source: sustainability_scope3_tracking_c1]"
+Q1,sentence_window,hashing_svd,vector,True,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,sentence_window,hashing_svd,vector,True,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,sentence_window,hashing_svd,vector,True,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Scope 3 Sustainability Tracking
+
+Sustainability teams in FMCG use retrieval-based assistants to compile Scope 3 emission evidence from supplier disclosures, logistics records, and packaging specifications. [source: sustainability_scope3_tracking_c1]"
+Q1,sentence_window,hashing_svd,hybrid,False,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,sentence_window,hashing_svd,hybrid,False,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,sentence_window,hashing_svd,hybrid,False,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Scope 3 Sustainability Tracking
+
+Sustainability teams in FMCG use retrieval-based assistants to compile Scope 3 emission evidence from supplier disclosures, logistics records, and packaging specifications. [source: sustainability_scope3_tracking_c1]"
+Q1,sentence_window,hashing_svd,hybrid,True,How does GenAI improve SKU-store demand forecasting in FMCG?,"# Retail Demand Forecasting with GenAI in FMCG
+
+FMCG companies are combining time-series models with GenAI assistants to improve demand forecasting at SKU-store level. [source: retail_demand_forecasting_c1] # Inventory Rebalancing Across Distribution Network
+
+GenAI copilots support inventory rebalancing by retrieving demand trends, in-transit stock status, and lead-time constraints. [source: inventory_rebalancing_network_c1]"
+Q2,sentence_window,hashing_svd,hybrid,True,What are key risks in supplier risk monitoring copilots?,"# Procurement Risk Monitoring with Retrieval and LLMs
+
+Procurement teams use retrieval-based copilots to monitor supplier risk from contracts, shipment data, and external news. [source: procurement_risk_monitoring_c1] A typical architecture stores supplier documents in a vector database and retrieves evidence before generating risk summaries. [source: procurement_risk_monitoring_c1]"
+Q3,sentence_window,hashing_svd,hybrid,True,Which use case mentions SOP retrieval for warehouse operations?,"# Warehouse Automation Assistant
+
+FMCG warehouses are deploying AI assistants for slotting recommendations, workforce scheduling, and exception handling. [source: warehouse_automation_assistant_c1] # Scope 3 Sustainability Tracking
+
+Sustainability teams in FMCG use retrieval-based assistants to compile Scope 3 emission evidence from supplier disclosures, logistics records, and packaging specifications. [source: sustainability_scope3_tracking_c1]"
